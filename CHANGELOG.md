@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.2](https://github.com/bitwise-media-group/github-settings/compare/v2.0.1...v2.0.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update bitwise-media-group/github-workflows action to v8.4.0 ([#48](https://github.com/bitwise-media-group/github-settings/issues/48)) ([fd7e16f](https://github.com/bitwise-media-group/github-settings/commit/fd7e16f0428a073f37ee5c4376b7bbfbc1eecccc))
+* **deps:** update bitwise-media-group/github-workflows action to v8.5.0 ([#51](https://github.com/bitwise-media-group/github-settings/issues/51)) ([18079ef](https://github.com/bitwise-media-group/github-settings/commit/18079eff8c1da68a3abed94e7c6e0379aaf0849e))
+* **deps:** update bitwise-media-group/github-workflows action to v8.5.1 ([#55](https://github.com/bitwise-media-group/github-settings/issues/55)) ([e00553b](https://github.com/bitwise-media-group/github-settings/commit/e00553b2435d5aa7269d067f902bd207b2ff4336))
+* **deps:** update bitwise-media-group/github-workflows action to v9 ([#57](https://github.com/bitwise-media-group/github-settings/issues/57)) ([7a5496f](https://github.com/bitwise-media-group/github-settings/commit/7a5496ff6b94fbb8032b359de6346a578e777299))
+
 ## [2.0.1](https://github.com/bitwise-media-group/github-settings/compare/v2.0.0...v2.0.1) (2026-11-11)
 
 
